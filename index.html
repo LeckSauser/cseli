@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segeln & Psychologische Beratung</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-600">Sail & Seele</a>
+            <ul class="flex space-x-4">
+                <li><a href="#about" class="text-gray-600 hover:text-blue-500">Über uns</a></li>
+                <li><a href="#services" class="text-gray-600 hover:text-blue-500">Leistungen</a></li>
+                <li><a href="#gallery" class="text-gray-600 hover:text-blue-500">Galerie</a></li>
+                <li><a href="#contact" class="text-gray-600 hover:text-blue-500">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen bg-cover bg-center" style="background-image: url('https://picsum.photos/1920/1080?grayscale&blur=2');">
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="container mx-auto h-full flex flex-col justify-center items-center text-white relative">
+            <h1 class="text-5xl font-bold mb-4 hero-text-shadow">Finden Sie Ihren Kurs</h1>
+            <p class="text-xl hero-text-shadow">Psychologische Beratung auf dem Wasser</p>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-20">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8">Über uns</h2>
+            <p class="max-w-2xl mx-auto">Wir verbinden die heilsame Kraft des Segelns mit professioneller psychologischer Beratung. Unser Ziel ist es, Ihnen zu helfen, neue Perspektiven zu gewinnen und innere Stärke zu finden, während Sie die Freiheit auf dem Wasser erleben.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="bg-gray-200 py-20">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8">Unsere Leistungen</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-2">Einzelberatung</h3>
+                    <p>Individuelle Sitzungen in einer einzigartigen Umgebung, die auf Ihre persönlichen Bedürfnisse zugeschnitten sind.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-2">Paartherapie</h3>
+                    <p>Stärken Sie Ihre Beziehung und meistern Sie gemeinsame Herausforderungen auf einem gemeinsamen Törn.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-bold mb-2">Gruppenseminare</h3>
+                    <p>Erleben Sie persönliche Weiterentwicklung in einer kleinen Gruppe Gleichgesinnter.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8">Galerie</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img src="https://picsum.photos/400/300?random=1" alt="Segelboot" class="rounded-lg gallery-item">
+                <img src="https://picsum.photos/400/300?random=2" alt="Beratungs-Setting" class="rounded-lg gallery-item">
+                <img src="https://picsum.photos/400/300?random=3" alt="Landschaft" class="rounded-lg gallery-item">
+                <img src="https://picsum.photos/400/300?random=4" alt="Sonnenuntergang" class="rounded-lg gallery-item">
+                <div class="md:col-span-2">
+                    <video controls class="w-full rounded-lg">
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-blue-600 text-white py-20">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8">Kontaktieren Sie uns</h2>
+            <p class="mb-4">Bereit, die Segel zu setzen? Kontaktieren Sie uns für ein unverbindliches Erstgespräch.</p>
+            <a href="mailto:info@sailundseele.de" class="bg-white text-blue-600 font-bold py-2 px-4 rounded hover:bg-gray-200 transition">E-Mail senden</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-4">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2024 Sail & Seele. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
